@@ -2,7 +2,7 @@
 
 ## Dailytracker
 
-I'm as a company representative want to register organization
+I'm as a company representative want to register organization.
 Organization has employees and they are grouped to teams. 
 How employees appears in the system: own registration/mass upload/adding by one Each team has Master :) 
 Master rules standup 

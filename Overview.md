@@ -14,5 +14,4 @@ Each employee has stats page where we can see his progress by period
 Organization has stats page where we can see overall health of organization scoped by teams
 Roles in organisation:
 - manager (can see everything)
-- master (can see only his team)
 - employee( can see own stats only)

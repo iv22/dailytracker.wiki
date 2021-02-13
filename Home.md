@@ -14,6 +14,6 @@ Organization has stats page where we can see overall health of organization scop
 
 ### Roles in organisation:
 
-*     manager (can see everything)
-*     employee( can see own stats only)
+* manager (can see everything)
+* employee( can see own stats only)
 

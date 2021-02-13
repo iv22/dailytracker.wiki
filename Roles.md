@@ -11,7 +11,7 @@
 * I can see own statistic by Teams
 
 ### Employee assigned as Master
-* I can manage standups
+* I can manage Standups
 
 ## Admin
 * I can see administrator pages only
